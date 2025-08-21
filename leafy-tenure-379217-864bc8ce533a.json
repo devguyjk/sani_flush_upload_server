@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "leafy-tenure-379217",
+  "private_key_id": "864bc8ce533a8fa3d8ca705f4c07a7e0d0f1af32",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDhDFzip7LPTCcw\nB8ky4hHqD8UR5Ts/d40oRDoLcy9ZS7S+7S31lPPxZUrSiaP69iYhg7gWzcmElIaQ\n7y33YogzB0IAMG6bkOvuCRA0j70qeIsaIeUwxMF8NhcK//HA+/ga2dtru+Gy4RDe\nl+6pYbFtI+8tJL86k/A7rZhiVslhKr/KjXlTXRYhnhuGM+tsmM86hFyl9Vfq6AFM\nhDOncbmb2IIRxvOGIjmMKVyfjCGWo46dhoVGjLwkURxg4aZyp9VURvS3q1vGNByD\nIeD0uxz297WlfobPKSJQy814n6jdWYuljL64chwJjhskV5TVo5dbdGBtU+1EDvT0\nXDJF04KXAgMBAAECggEAC98hlT6gcvQC9d3V8hkKizeFafzBg9xpdgV8rwxGo/ts\n5Pd7tFfvsxJoqzOMksQNCI6QwE80bAnZEWiJ8GINFO1d63GinBKTMjgzLSVPUXVm\nF8eloKLNzCDJqrsMBJCmKrscVTy7hWVUWlGsdYNMSe7FLV33Yn6EWTmT73gW4R5i\nsFErJ+fTcIJGl4CAACT67ak08wDtnov7jGvF/dvAzQKhvfzSIttF1B0UkJhboshU\ncBsURmCdb5HPRz10xg+NNCdOppH4cYTdBS9Ak1d2yDAGnuavI5U4kCJBS5lLDF0G\nbfV9avSxUKzIYBb0R491RgOaSetWuMwXLB7ILlZFHQKBgQD3MFiTBamycaU9DOKO\nFJGAsWaAfQXkhNW27bXFRCn3kgU4FjZvR2pePpAK0T2465qCrSt1EJvqHSTEJ1dH\nVt/f8ZWfgnl4Mub2efEy+7SMhWkHnA+0mL2EcJRR3YhfxWj3/Y1Op+lHJDyn3/gm\nya7VWtYPuGTrUq7ujRXhnN3+UwKBgQDpEfqvzEOpK4T5iv8VZP0R/XM31FS9pajj\nDeiaB60CHuW1YcwEqFsfBF8BSgkhlTr9HxqmQxSJyrTQ5Xo6UTVFvP6nkmBthGth\n44DxHbB5GDTo1lQsP7MAZYS+9tscGNwkaTj1VQ8JsLL08uT2XraIKOkIdTrJT1hN\nLcEXQDU6LQKBgGro/RYxl9C2+GmsPfyHhtrrX1LpP/gzP5/LthdowOHzxNAaQ1bj\nw2yZkIEtOI3XUM9+CFKsaVLbYgB4p3YSa+eWvEjuDI1hLqWh3iFX3iH8vY1uARjy\nCt3SN0QlFYuefSTtBAXl964uTRGqe9CC4Fwk2nqYHQXuj/xbBwC6cQVDAoGAGBcp\nqD4eyD+dUQXS8+0qU0+1NxIVaDzVRhLL9g/RDCURbTwckGaudHhJMaLrarM4E63B\nXWoVl2CCbA0sIxb9wKWWVM/Gc8t6JfYT/9gnw3yDC4YL0T8MS4AyxmJRp4fSSVku\n7/zIvyGqfbMVg3mquEwyOhOT7fbrk56lFLgoSEkCgYEA507AEDKexz7R0I46NCZM\nutUzWq/g9J3qPySdQlfmGDTrGtnmyzJQz0DLHR0A4byJn1iFc3Wv22BM5ya8VYdx\n3qZ/bmDlh49AW00J2D+W4lFO29i5M6lEdA2uln5LSXR8nlWgd9YUALu7oYVIpa0N\nI7IXuvqOpGVtV2t8pau9qKo=\n-----END PRIVATE KEY-----\n",
+  "client_email": "sani-flush-cam-acct@leafy-tenure-379217.iam.gserviceaccount.com",
+  "client_id": "113515151658079348505",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sani-flush-cam-acct%40leafy-tenure-379217.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
